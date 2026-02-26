@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Melhor Namoro do Mundo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(-45deg, #000000, #1a1a1a, #33001a, #1a1a1a);
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            color: white;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #ff66b3;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        nav button {
+            background: linear-gradient(45deg, #ff4da6, #ff1a8c);
+            border: none;
+            margin: 5px;
+            padding: 10px 15px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ff4da6;
+        }
+
+        .section {
+            display: none;
+            padding: 30px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .timeline {
+            border-left: 3px solid #ff66b3;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 220px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #ff4da6;
+        }
+
+        .box-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 12px;
+            width: 220px;
+            border: 1px solid #ff66b3;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #ff4da6;
+        }
+
+        .future-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .future-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #ff80bf;
+            transition: 0.3s;
+        }
+
+        .future-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #ff4da6;
+        }
+
+        .future-item img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>💖 O Melhor Namoro do Mundo 💖</h1>
+
+    <nav>
+        <button onclick="showSection('historia')">História</button>
+        <button onclick="showSection('fotos')">Fotos</button>
+        <button onclick="showSection('datas')">Datas</button>
+        <button onclick="showSection('tradicoes')">Tradições</button>
+        <button onclick="showSection('planos')">Planos Futuros</button>
+    </nav>
+
+    <!-- HISTÓRIA -->
+    <div id="historia" class="section active">
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Agosto 2023</h3>
+                <p>Nos conhecemos através de amigos em comum, conversamos por um tempo e mantivemos sigilo até começarmos um namoro de verdade.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>2024</h3>
+                <p>Tivemos problemas como todo casal, mas não desistimos. Sabemos que o melhor namoro é aquele onde ambos estão dispostos a evoluir juntos.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>2025</h3>
+                <p>Muitas memórias boas e bastante amadurecimento como pessoas e como casal.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOTOS -->
+    <div id="fotos" class="section">
+        <div class="gallery">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+        <img src="foto4.jpg">
+        <img src="foto5.jpg">
+        <img src="foto6.jpg">
+        <img src="foto7.jpg">
+        <img src="foto8.jpg">
+        <img src="foto9.jpg">
+        <img src="foto10.jpg">
+        <img src="foto11.jpg">
+        <img src="foto12.jpg">
+        <img src="foto13.jpg">
+        <img src="foto14.jpg">
+        <img src="foto15.jpg">
+        <img src="foto16.jpg">
+        <img src="foto17.jpg">
+        <img src="foto18.jpg">
+        <img src="foto19.jpg">
+        <img src="foto20.jpg">
+        </div>
+    </div>
+
+    <!-- DATAS -->
+    <div id="datas" class="section">
+        <div class="box-container">
+            <div class="box">💘 Aniversário de namoro 12/08</div>
+            <div class="box">🎂 Aniversário dela 19/11</div>
+            <div class="box">🎂 Meu aniversário 18/04</div>
+            <div class="box">🎆 Ano Novo juntos</div>
+        </div>
+    </div>
+
+    <!-- TRADIÇÕES -->
+    <div id="tradicoes" class="section">
+        <div class="box-container">
+            <div class="box">Escrever cartas nos aniversários</div>
+            <div class="box">Sair para jantar todo dia 12</div>
+            <div class="box">Dar flores para ela</div>
+            <div class="box">Mentiras aleatórias divertidas dela</div>
+            <div class="box">Ela dormir no lado mais fresco</div>
+            <div class="box">Ela comemorar novas conquistas dirigindo</div>
+        </div>
+    </div>
+
+    <!-- PLANOS -->
+    <div id="planos" class="section">
+        <div class="future-grid">
+            <div class="future-item">🏠 Nossa casa <img src="foto casa.jpg"></div>
+            <div class="future-item">🚗 Nosso carro <img src="foto carro.jpg"></div>
+            <div class="future-item">🐶 Cachorros <img src="foto cachorro.jpg"></div>
+            <div class="future-item">👶 Filhos <img src="foto filhos.jpg"></div>
+            <div class="future-item">✈️ Viagens <img src="foto viagem1.jpg"></div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(id) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+
+</body>
+
+</html>
